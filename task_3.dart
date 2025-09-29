@@ -3,7 +3,7 @@ import 'dart:math' as math;
 class TCircle {
   double radius;
   TCircle() : radius = 0.0;
-  
+
   TCircle.withRadius(this.radius);
 
   TCircle.copy(TCircle other) : radius = other.radius;
@@ -59,8 +59,4 @@ void main() {
   print('Коло 5 (Коло 1 * 2):');
   circle5.output();
   print('');
-
-  circle1.radius = 7.0;
-  print('Коло 1 після зміни радіуса:');
-  circle1.output();
 }
